@@ -30,6 +30,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             ["TextBlock"] = HandleXmlElement_TextBlock,
             ["MarkdownTextBlock"] = HandleXmlElement_TextBlock,
             ["Image"] = HandleXmlElement_Image,
+            ["MediaElement"] = HandleXmlElement_MediaElement,
             ["Grid"] = HandleXmlElement_Grid,
             ["StackPanel"] = HandleXmlElement_StackPanel,
             ["Border"] = HandleXmlElement_Border,
